@@ -1,3 +1,4 @@
 dist/
 sns/
 __pycache__/
+daily/*.log
